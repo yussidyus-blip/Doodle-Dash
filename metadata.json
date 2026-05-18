@@ -1,0 +1,8 @@
+{
+  "name": "Doodle Dash: Local Party Pictionary",
+  "description": "A vibrant, pass-and-play Pictionary game for 2-4 players with a secret word reveal, drawing canvas, and score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
